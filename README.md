@@ -4,6 +4,17 @@ A Streamlit app that takes class attendance from a live camera. It recognises th
 
 Course project for Pattern Recognition.
 
+## Screenshots
+
+![The dashboard with the camera running on the sample dataset](screenshot-dashboard.png)
+
+The dashboard running on the sample dataset, with a video file standing in for the camera. Jackie Chan's photo is recognised and marked present.
+
+![The attendance records page](screenshot-attendance.png)
+
+The Attendance page with one record. It reads Late because the session start was still at its default 09:00 and the mark came hours later; with the session start set to the lecture time, the same mark reads Present.
+
+
 ## What it does
 
 **Live camera attendance**
